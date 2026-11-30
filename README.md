@@ -1,3 +1,2 @@
 # Multi-Tenant AI Automation Management System (MAAMS)
-&amp;
 The project focuses on managing AI automation services provided to multiple businesses through a centralized database. As businesses use different automations for tasks such as customer support, lead management and appointment scheduling, keeping track of their services, configurations, deployments and performance can become difficult. The system will maintain records of businesses, automation services, their assignments, execution histories and related data. It will allow multiple businesses to use the same automation services while keeping their individual records and configurations separate. The database will also support queries to track performance, identify failures and analyze automation usage.
